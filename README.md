@@ -60,3 +60,6 @@ Recorded laps are displayed in reverse chronological order with the most recent 
 Browser Compatibility
 The application works in all modern web browsers that support ES6 JavaScript features including arrow functions, const and let declarations, and modern DOM manipulation methods.
 
+SCREENSHOT
+<img width="1031" height="659" alt="image" src="https://github.com/user-attachments/assets/28419c05-98be-48ef-991e-35bdbf2d8dbc" />
+
