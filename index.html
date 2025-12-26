@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stopwatch-container">
+        <div class="stopwatch-wrapper">
+            <div class="stopwatch-header">
+                <h1 class="stopwatch-title">Stopwatch</h1>
+            </div>
+            
+            <div class="stopwatch-display-container">
+                <div class="stopwatch-display" id="stopwatch-display">00:00:00:00</div>
+            </div>
+            
+            <div class="stopwatch-controls">
+                <button class="stopwatch-btn stopwatch-btn-start" id="stopwatch-start" type="button">
+                    <span class="stopwatch-btn-text">Start</span>
+                    <span class="stopwatch-btn-loader">Loading...</span>
+                </button>
+                <button class="stopwatch-btn stopwatch-btn-stop" id="stopwatch-stop" type="button" disabled>
+                    <span class="stopwatch-btn-text">Stop</span>
+                    <span class="stopwatch-btn-loader">Loading...</span>
+                </button>
+                <button class="stopwatch-btn stopwatch-btn-lap" id="stopwatch-lap" type="button" disabled>
+                    <span class="stopwatch-btn-text">Lap</span>
+                    <span class="stopwatch-btn-loader">Loading...</span>
+                </button>
+                <button class="stopwatch-btn stopwatch-btn-reset" id="stopwatch-reset" type="button">
+                    <span class="stopwatch-btn-text">Reset</span>
+                    <span class="stopwatch-btn-loader">Loading...</span>
+                </button>
+            </div>
+            
+            <div class="stopwatch-laps-container" id="stopwatch-laps-container">
+                <div class="stopwatch-laps-list" id="stopwatch-laps-list"></div>
+            </div>
+        </div>
+        
+       
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
